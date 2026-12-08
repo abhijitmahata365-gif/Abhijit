@@ -1,202 +1,256 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abhijit Mahata | Links</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --primary-red: #FF0000;
-            --deep-space: radial-gradient(circle at top, #1a2a6c, #b21f1f, #fdbb2d); /* Backup Gradient */
-            --space-grad: linear-gradient(180deg, #0f172a 0%, #020617 100%);
-            --card-bg: rgba(255, 255, 255, 0.05);
-            --text-white: #f8fafc;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Outfit', sans-serif;
-            background: var(--space-grad);
-            color: var(--text-white);
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            padding: 40px 20px;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 450px;
-            text-align: center;
-        }
-
-        /* --- Profile Section --- */
-        .profile-container {
-            margin-bottom: 30px;
-        }
-
-        .profile-img {
-            width: 110px;
-            height: 110px;
-            border-radius: 50%;
-            background: #222;
-            margin: 0 auto 15px;
-            border: 3px solid var(--primary-red);
-            box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-        }
-
-        .profile-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover; /* Keeps image aspect-ratio intact when cropping to circle */
-        }
-
-        .profile-img i {
-            font-size: 3rem;
-            color: #444;
-        }
-
-        h1 {
-            font-size: 1.5rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-            letter-spacing: 0.5px;
-        }
-
-        .bio {
-            font-size: 0.9rem;
-            color: #94a3b8;
-            font-weight: 300;
-            margin-bottom: 35px;
-        }
-
-        /* --- Buttons --- */
-        .links-group {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .link-card {
-            background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 18px 25px;
-            border-radius: 16px;
-            text-decoration: none;
-            color: white;
-            display: flex;
-            align-items: center;
-            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-
-        .link-card:hover {
-            transform: scale(1.03);
-            background: rgba(255, 255, 255, 0.1);
-            border-color: var(--primary-red);
-        }
-
-        .link-card i {
-            font-size: 1.4rem;
-            width: 35px;
-            margin-right: 15px;
-            text-align: center;
-        }
-
-        .link-card span {
-            font-weight: 500;
-            font-size: 1rem;
-        }
-
-        /* Platform specific icons */
-        .fa-steam { color: #4682B4; }
-        .fa-instagram { color: #e1306c; }
-        .fa-indian-rupee-sign { color: #00baf2; } /* Styled to UPI/Paytm Cyan */
-        .fa-discord { color: #5865F2; }
-        .fa-facebook { color: #1877F2; }
-
-        /* --- Footer --- */
-        footer {
-            margin-top: 50px;
-            padding-bottom: 20px;
-        }
-
-        .payment-note {
-            font-size: 0.75rem;
-            color: #475569;
-            margin-bottom: 15px;
-        }
-
-        .payment-note i {
-            margin-right: 5px;
-        }
-
-        .copyright {
-            font-size: 0.7rem;
-            color: #334155;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f5ef">
+<title>Hillbound — a local travel planner</title>
+<style>
+:root{--ink:#18362f;--forest:#214c40;--moss:#75927a;--mint:#e5eee5;--paper:#f6f5ef;--white:#fffefa;--line:#dfe4dc;--muted:#6e7f76;--gold:#dbad56;--coral:#d9795d;--shadow:0 18px 50px #23433812;--serif:Georgia,"Times New Roman",serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit}
+button{cursor:pointer}
+.site-shell{max-width:1440px;margin:auto;padding:0 5.4vw}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dfe4dc}
+.brand{display:flex;align-items:center;gap:10px;font-weight:760;letter-spacing:-.04em;font-size:21px}
+.brand-mark{width:35px;height:35px;background:var(--forest);color:#fff;border-radius:12px;display:grid;place-items:center}
+.brand-mark svg{width:21px}
+.brand small{font-size:10px;display:block;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:650;line-height:1.1}
+nav{display:flex;align-items:center;gap:34px;font-size:13px;color:#50685d;font-weight:600}
+nav a:hover{color:var(--coral)}
+.nav-cta,.primary{background:var(--forest);color:white;border:0;border-radius:999px;padding:13px 20px;font-weight:650;transition:.2s}
+.nav-cta:hover,.primary:hover{background:#163a30;transform:translateY(-1px)}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:5vw;align-items:center;padding:72px 0 48px}
+.eyebrow{display:flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.15em;font-size:10px;color:#6e8275;font-weight:750}
+.eyebrow:before{content:"";height:1px;width:27px;background:var(--coral)}
+h1,h2,h3,p{margin-top:0}
+h1{font:500 clamp(46px,6vw,80px)/.99 var(--serif);letter-spacing:-.055em;margin:21px 0 22px;max-width:650px}
+h1 em{color:#b36d50;font-weight:500}
+.hero-copy{max-width:480px;color:#687b70;font-size:16px;line-height:1.75;margin-bottom:30px}
+.quick-form{display:flex;align-items:stretch;gap:0;background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:7px;max-width:570px}
+.field{padding:8px 15px;flex:1;border-right:1px solid var(--line)}
+.field label{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#89978e;font-weight:750;margin-bottom:2px}
+.field select{border:0;background:transparent;color:var(--ink);font-weight:650;outline:none;width:100%;font-size:13px}
+.quick-form .primary{border-radius:12px;white-space:nowrap;padding:0 18px}
+.hero-foot{display:flex;align-items:center;gap:15px;margin-top:20px;font-size:12px;color:var(--muted)}
+.avatar-stack{display:flex;padding-left:5px}
+.avatar{margin-left:-5px;width:25px;height:25px;border-radius:50%;border:2px solid var(--paper);background:#d8ab70;display:grid;place-items:center;font-size:11px}
+.avatar:nth-child(2){background:#a6b9a0}.avatar:nth-child(3){background:#da9273}
+.hero-visual{position:relative;min-height:470px;background:#e7eee7;border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
+.map-wash{position:absolute;inset:0;background:radial-gradient(ellipse at 71% 25%,#f7f3df 0 14%,transparent 14.5%),radial-gradient(ellipse at 17% 75%,#d5e4d6 0 25%,transparent 25.5%),linear-gradient(155deg,#dce8df,#eef0e1 57%,#d2dfd4)}
+.map-lines{position:absolute;inset:-5%;opacity:.35;background-image:linear-gradient(31deg,transparent 48%,#fff 49%,#fff 50%,transparent 51%),linear-gradient(127deg,transparent 48%,#fff 49%,#fff 50%,transparent 51%);background-size:112px 90px,155px 126px;transform:rotate(-8deg)}
+.map-label{position:absolute;color:#60776a;font-size:10px;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+.map-label.siliguri{left:20%;bottom:21%}.map-label.darjeeling{left:56%;top:34%}.map-label.kalimpong{right:10%;top:47%}.map-label.mirik{left:33%;top:53%}
+.route{position:absolute;inset:0;width:100%;height:100%}
+.route path{fill:none;stroke:#ce805e;stroke-width:2.5;stroke-dasharray:5 7;stroke-linecap:round}
+.pin{position:absolute;width:29px;height:29px;border:5px solid #fbfaf4;border-radius:50%;background:var(--coral);box-shadow:0 4px 12px #244b3d30}
+.pin:after{content:"";position:absolute;inset:5px;border-radius:50%;background:white}
+.pin.p1{left:21%;bottom:29%}.pin.p2{left:56%;top:38%}.pin.p3{right:17%;top:52%}
+.map-card{position:absolute;left:22px;top:22px;background:#fffefaeb;backdrop-filter:blur(8px);border-radius:14px;padding:13px 16px;box-shadow:0 8px 30px #23433813}
+.map-card strong{font:500 20px var(--serif);display:block}.map-card span{font-size:11px;color:var(--muted)}
+.floating-stop{position:absolute;right:22px;bottom:22px;background:var(--white);padding:13px 15px;border-radius:14px;box-shadow:var(--shadow);display:flex;align-items:center;gap:11px;font-size:12px}
+.floating-stop .sun{width:34px;height:34px;background:#f6ead0;border-radius:11px;display:grid;place-items:center;color:#ac7532;font-size:17px}
+.floating-stop b{display:block;font-size:13px}
+.hero-stat{position:absolute;left:25px;bottom:25px;color:#536e61;font-size:11px}
+.hero-stat strong{font:500 28px var(--serif);color:var(--ink);display:block}
+.section{padding:75px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:28px}
+.section-head .eyebrow{margin-bottom:12px}
+h2{font:500 clamp(34px,4vw,50px)/1.05 var(--serif);letter-spacing:-.045em;margin:0}
+.section-intro{max-width:360px;color:var(--muted);font-size:13px;margin:0 0 4px}
+.filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:25px}
+.filter{border:1px solid var(--line);background:transparent;color:#65766c;border-radius:999px;padding:8px 14px;font-size:12px;font-weight:650;transition:.15s}
+.filter:hover,.filter.active{border-color:var(--forest);background:var(--forest);color:#fff}
+.search{margin-left:auto;position:relative}
+.search input{border:1px solid var(--line);border-radius:999px;background:#fffefa;padding:9px 15px 9px 36px;width:205px;outline:none;font-size:12px}
+.search svg{width:15px;position:absolute;left:13px;top:10px;color:#718378}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.destination-card{background:var(--white);border:1px solid #e4e6de;border-radius:17px;overflow:hidden;transition:.22s;box-shadow:0 5px 18px #23433806}
+.destination-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.scene{height:148px;position:relative;overflow:hidden;background:linear-gradient(150deg,#bfcebc,#e5d9be)}
+.scene:before,.scene:after{content:"";position:absolute;left:-10%;width:120%;height:75%;bottom:-28%;border-radius:50% 50% 0 0}
+.scene:before{background:#839d85;transform:rotate(-7deg);bottom:-33%}
+.scene:after{background:#526f60;transform:rotate(7deg);bottom:-52%;opacity:.85}
+.scene .sun-disc{position:absolute;width:46px;height:46px;border-radius:50%;background:#f1d69e;top:22px;right:35px;opacity:.92}
+.scene .scene-icon{position:absolute;z-index:2;left:18px;top:15px;width:34px;height:34px;background:#fffefaD9;border-radius:11px;display:grid;place-items:center;font-size:17px}
+.scene .scene-note{position:absolute;right:13px;bottom:13px;z-index:3;font-size:9px;letter-spacing:.11em;text-transform:uppercase;color:#fff;font-weight:750;text-shadow:0 1px 5px #173a2c}
+.scene.tea{background:linear-gradient(165deg,#dae5cf,#f0dbac 68%,#9cb69a)}.scene.tea:before{background:#9db08b}.scene.tea:after{background:#607c59}
+.scene.ridge{background:linear-gradient(145deg,#cfdfdf,#f5dfbd 64%,#9db7b5)}.scene.ridge:before{background:#92aaa5}.scene.ridge:after{background:#54746e}
+.scene.forest{background:linear-gradient(145deg,#bfd2c0,#f1dfbc 62%,#a6bd9e)}.scene.forest:before{background:#819a79}.scene.forest:after{background:#46664f}
+.scene.wild{background:linear-gradient(145deg,#d5dfc5,#e8d5a5 64%,#9ab183)}.scene.wild:before{background:#a5b57e}.scene.wild:after{background:#697e4d}
+.scene.trek{background:linear-gradient(145deg,#c4d2d6,#f2d8b7 62%,#99adb0)}.scene.trek:before{background:#829a9d}.scene.trek:after{background:#465f68}
+.scene.urban{background:linear-gradient(145deg,#d6dfd2,#f0d7b0 65%,#b5a489)}.scene.urban:before{background:#aa9e85}.scene.urban:after{background:#6e7667}
+.card-body{padding:15px 16px 16px}
+.card-meta{display:flex;align-items:center;justify-content:space-between;color:#849189;font-size:10px;text-transform:uppercase;letter-spacing:.075em;font-weight:700}
+.card-meta .type{color:#b06e51}
+.card-body h3{font:500 24px/1.1 var(--serif);letter-spacing:-.025em;margin:9px 0 7px}
+.card-body p{color:#748279;font-size:12px;line-height:1.55;min-height:38px;margin:0 0 12px}
+.card-bottom{border-top:1px solid #edf0e9;padding-top:11px;display:flex;align-items:center;justify-content:space-between}
+.travel-time{font-size:11px;color:#65776c;display:flex;align-items:center;gap:5px}
+.add-button{background:transparent;border:1px solid #dce3da;color:var(--forest);border-radius:999px;padding:6px 11px;font-size:11px;font-weight:700}
+.add-button:hover,.add-button.added{background:var(--mint);border-color:#c7d8c8}
+.add-button.added{color:#43634c}
+.empty-state{grid-column:1/-1;text-align:center;padding:45px 20px;color:var(--muted);border:1px dashed var(--line);border-radius:16px}
+.planner-wrap{background:#e8eee7;border-radius:28px;padding:52px 5vw;position:relative;overflow:hidden}
+.planner-wrap:after{content:"";position:absolute;width:430px;height:430px;right:-180px;top:-235px;border:1px solid #fff9;border-radius:50%;box-shadow:0 0 0 45px #ffffff12,0 0 0 90px #ffffff10;pointer-events:none}
+.planner-top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:31px}
+.planner-top p{color:#667a6e;max-width:330px;font-size:13px;margin:0}
+.planner-controls{display:grid;grid-template-columns:1fr 1.3fr 1fr auto;gap:12px;align-items:end;position:relative;z-index:1}
+.control{background:#fffefa;border:1px solid #dce4dc;border-radius:13px;padding:10px 13px}
+.control label{font-size:9px;text-transform:uppercase;letter-spacing:.12em;color:#87958c;font-weight:750;display:block;margin-bottom:3px}
+.control select{width:100%;border:0;background:transparent;color:var(--ink);font-weight:650;outline:none;font-size:13px}
+.style-choice{display:flex;gap:5px;flex-wrap:wrap}
+.style-option{border:1px solid #dce4dc;background:#fffefa;color:#6d7c72;border-radius:999px;padding:6px 9px;font-size:10px}
+.style-option.active{background:var(--forest);border-color:var(--forest);color:white}
+.planner-controls .primary{height:47px;border-radius:13px;white-space:nowrap}
+.plan-output{position:relative;z-index:1;margin-top:25px}
+.plan-empty{border-top:1px solid #d4dfd4;padding-top:18px;color:#74857a;font-size:12px}
+.plan-head{display:flex;justify-content:space-between;align-items:center;margin:30px 0 15px}
+.plan-head h3{font:500 27px var(--serif);margin:0}
+.plan-head button{border:1px solid #cdd8ce;color:var(--forest);background:transparent;border-radius:999px;padding:8px 13px;font-size:11px;font-weight:650}
+.plan-day{display:grid;grid-template-columns:90px 1fr;gap:15px;padding:17px 0;border-top:1px solid #d4dfd4}
+.day-label{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#75867b;font-weight:750;padding-top:3px}
+.day-items{display:flex;flex-wrap:wrap;gap:9px}
+.stop{background:#fffefa;border-radius:12px;padding:11px 14px;min-width:180px;flex:1}
+.stop strong{font:500 18px var(--serif);display:block}
+.stop span{font-size:10px;color:#7b8a80}
+.route-note{font-size:12px;color:#677b6e;padding:9px 12px;background:#dce7dc;border-radius:10px;margin-top:7px}
+.local-note{padding:65px 0 74px;display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw;align-items:center}
+.note-mark{width:53px;height:53px;border-radius:17px;background:#f3e5c8;display:grid;place-items:center;font-size:23px;margin-bottom:19px}
+.local-note h2{font-size:39px}
+.local-note p{color:var(--muted);max-width:570px;margin:14px 0 0;font-size:14px}
+.quote{font:italic 23px/1.45 var(--serif);color:#426052;border-left:2px solid var(--coral);padding-left:23px;max-width:500px}
+.quote small{display:block;font:700 10px var(--sans);color:#8a988e;text-transform:uppercase;letter-spacing:.12em;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:25px 0 35px;color:#87948b;font-size:11px;display:flex;justify-content:space-between}
+footer strong{color:var(--forest)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:white;padding:11px 17px;border-radius:999px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:10}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.hero{gap:3vw}.planner-controls{grid-template-columns:1fr 1.4fr 1fr}.planner-controls>.primary{grid-column:1/-1}.planner-controls>.control:last-of-type{grid-column:2}}
+@media(max-width:720px){.site-shell{padding:0 21px}header{height:70px}nav{display:none}.hero{grid-template-columns:1fr;padding:53px 0 30px;gap:32px}.hero-visual{min-height:370px}.quick-form{flex-wrap:wrap}.field{min-width:40%}.quick-form .primary{min-height:45px;flex:1}.section{padding:52px 0}.section-head{align-items:start;flex-direction:column;gap:12px}.section-intro{max-width:480px}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.scene{height:126px}.card-body{padding:13px}.card-body h3{font-size:21px}.search{margin-left:0}.planner-wrap{padding:34px 22px}.planner-top{align-items:start;flex-direction:column}.planner-controls{grid-template-columns:1fr 1fr}.planner-controls>.control:nth-child(2){grid-column:1/-1;grid-row:2}.planner-controls>.primary{grid-column:1/-1}.planner-controls>.control:last-of-type{grid-column:auto}.local-note{grid-template-columns:1fr;gap:24px;padding:50px 0}.local-note h2{font-size:34px}.quote{font-size:20px}}
+@media(max-width:430px){h1{font-size:49px}.grid{grid-template-columns:1fr 1fr}.scene{height:112px}.card-body p{font-size:11px}.card-body h3{font-size:19px}.card-meta{font-size:8px}.add-button{padding:5px 8px}.travel-time{font-size:10px}.hero-visual{min-height:320px}.map-label{font-size:8px}.plan-day{grid-template-columns:62px 1fr;gap:8px}.stop{min-width:100%;}.planner-controls{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body>
-
-<div class="container">
-    <div class="profile-container">
-        <div class="profile-img">
-            <img src="img001.png" alt="Abhijit Mahata">
-        </div>
-        <h1>Abhijit Mahata</h1>
-        <p class="bio">Student | Video Editor | Pro Gamer</p>
+<div class="site-shell">
+<header>
+  <a class="brand" href="#" aria-label="Hillbound home"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 18 6-10 4 6 3-4 5 8H3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m7 18 5-6 4 6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="18" cy="5" r="2" fill="#e3bd70"/></svg></span><span>hillbound<small>north bengal, thoughtfully</small></span></a>
+  <nav><a href="#destinations">Explore places</a><a href="#planner">Plan a trip</a><a href="#local-notes">Local notes</a></nav>
+  <a class="nav-cta" href="#planner">Build my itinerary <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div>
+    <div class="eyebrow">A little closer to the mountains</div>
+    <h1 id="hero-title">The hills start in the <em>plains.</em></h1>
+    <p class="hero-copy">Make the most of Siliguri and the hills around it. Find a pace that feels right, then let the tea gardens, quiet ridges and mountain air fill in the rest.</p>
+    <div class="quick-form">
+      <div class="field"><label for="start-point">Starting from</label><select id="start-point"><option>Siliguri</option><option>Bagdogra Airport</option><option>NJP Station</option></select></div>
+      <div class="field"><label for="quick-days">Trip length</label><select id="quick-days"><option value="1">1 day</option><option value="2" selected>2 days</option><option value="3">3 days</option><option value="4">4 days</option><option value="5">5 days</option></select></div>
+      <button class="primary" id="quick-plan">Find my route <span aria-hidden="true">→</span></button>
     </div>
-
-    <div class="links-group">
-        <a href="https://steamcommunity.com/id/abhijitmahata/" target="_blank" class="link-card">
-            <i class="fab fa-steam"></i>
-            <span>Steam</span>
-        </a>
-
-        <a href="https://www.facebook.com/abhijitmahata.in" target="_blank" class="link-card">
-            <i class="fab fa-facebook"></i>
-            <span>Facebook</span>
-        </a> 
-        
-        <a href="https://www.instagram.com/abhijit_065" target="_blank" class="link-card">
-            <i class="fab fa-instagram"></i>
-            <span>Instagram</span>
-        </a> 
-
-        <a href="upi://pay?pa=8346056125@ybl&pn=ABHIJITMAHATA" class="link-card" style="border: 1px solid rgba(255, 0, 0, 0.3);">
-            <i class="fas fa-indian-rupee-sign"></i>
-            <span>UPI</span>
-        </a>
-
-        <a href="https://discord.gg/2q98Kkr2eE" target="_blank" class="link-card">
-            <i class="fab fa-discord"></i>
-            <span>Join My Discord Server</span>
-        </a>
+    <div class="hero-foot"><span class="avatar-stack"><i class="avatar">☀</i><i class="avatar">⌁</i><i class="avatar">✿</i></span><span>Made for slower mornings and the scenic way up.</span></div>
+  </div>
+  <div class="hero-visual" aria-label="Illustrated route from Siliguri through Mirik to Darjeeling">
+    <div class="map-wash"></div><div class="map-lines"></div>
+    <svg class="route" viewBox="0 0 600 470" preserveAspectRatio="none" aria-hidden="true"><path d="M130 345 C195 320 186 255 285 248 S355 160 390 157 S478 178 510 222"/></svg>
+    <span class="map-label siliguri">Siliguri</span><span class="map-label darjeeling">Darjeeling</span><span class="map-label kalimpong">Kalimpong</span><span class="map-label mirik">Mirik</span>
+    <i class="pin p1"></i><i class="pin p2"></i><i class="pin p3"></i>
+    <div class="map-card"><strong>Your hills, your way.</strong><span>Routes that leave room to wander</span></div>
+    <div class="hero-stat"><strong>15</strong>nearby places to start with</div>
+    <div class="floating-stop"><span class="sun">☼</span><span><b>Take the long way</b>There’s always a view around the bend.</span></div>
+  </div>
+</section>
+<section class="section" id="destinations">
+  <div class="section-head"><div><div class="eyebrow">A good place to begin</div><h2>Pick your kind of escape.</h2></div><p class="section-intro">From a quick breather near town to a few days among the clouds. Save the places calling your name.</p></div>
+  <div class="filters" role="group" aria-label="Filter destinations">
+    <button class="filter active" data-filter="All">All places <span class="count">15</span></button>
+    <button class="filter" data-filter="Tea & towns">Tea & towns</button>
+    <button class="filter" data-filter="Quiet hills">Quiet hills</button>
+    <button class="filter" data-filter="Wild & green">Wild & green</button>
+    <button class="filter" data-filter="Big views">Big views</button>
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="search" type="search" placeholder="Find a place…" aria-label="Find a destination"></label>
+  </div>
+  <div class="grid" id="destination-grid"></div>
+</section>
+<section class="section" id="planner">
+  <div class="planner-wrap">
+    <div class="planner-top"><div><div class="eyebrow">A route with room to breathe</div><h2>Put a trip together.</h2></div><p>Choose your time and the feeling you’re after. We’ll sketch a local-first route from Siliguri.</p></div>
+    <div class="planner-controls">
+      <div class="control"><label for="days">Time away</label><select id="days"><option value="1">A day out</option><option value="2" selected>A weekend · 2 days</option><option value="3">3 days</option><option value="4">4 days</option><option value="5">5 days</option></select></div>
+      <div class="control"><label>What sounds good?</label><div class="style-choice" role="group" aria-label="Choose a travel style">
+        <button class="style-option active" data-style="mix">A little of everything</button><button class="style-option" data-style="tea">Tea & heritage</button><button class="style-option" data-style="quiet">Slow & scenic</button><button class="style-option" data-style="wild">Nature & wildlife</button><button class="style-option" data-style="views">Big mountain views</button>
+      </div></div>
+      <div class="control"><label for="pace">Your pace</label><select id="pace"><option value="easy">Easy-going</option><option value="balanced" selected>Balanced</option><option value="full">See more</option></select></div>
+      <button class="primary" id="build-plan">Build itinerary <span aria-hidden="true">→</span></button>
     </div>
-
-    <footer>
-        <p class="payment-note">
-            <i class="fas fa-shield-alt"></i> Secure payments via PhonePe / UPI 
-        </p>
-        <p class="copyright">&copy; 2026 ABHIJIT MAHATA</p>
-    </footer>
+    <div class="plan-output" id="plan-output"><div class="plan-empty">Your route will show up here. Add any must-see places above, or let us pick a few.</div></div>
+  </div>
+</section>
+<section class="local-note" id="local-notes">
+  <div><span class="note-mark">✳</span><div class="eyebrow">A note from the foothills</div><h2>Keep the plan light.</h2><p>Mountain roads take their own time. Leave a little breathing room between stops, check local conditions before you set out, and let the weather have a say.</p></div>
+  <div class="quote">“The best part of the journey is usually the stop you didn’t plan.”<small>Take the scenic way · Hillbound field note</small></div>
+</section>
+</main>
+<footer><span><strong>hillbound</strong> · A local travel planner for North Bengal</span><span>Thoughtful routes, made for real days out.</span></footer>
 </div>
-
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const places=[
+{id:"darjeeling",name:"Darjeeling",type:"Tea & towns",filter:"Tea & towns",scene:"tea",icon:"☕",distance:"70 km",time:"3–4 hr",best:"The classic hill escape",tags:["tea","views","mix"],score:10,desc:"Toy trains, old lanes and tea gardens with a mountain view."},
+{id:"mirik",name:"Mirik",type:"Quiet hills",filter:"Quiet hills",scene:"ridge",icon:"◉",distance:"50 km",time:"2–2.5 hr",best:"Lake & tea country",tags:["quiet","tea","mix"],score:9,desc:"A lakeside stroll, pine-scented air and a gentler hill day."},
+{id:"kurseong",name:"Kurseong",type:"Tea & towns",filter:"Tea & towns",scene:"tea",icon:"⌁",distance:"45 km",time:"1.5–2 hr",best:"A railway town in the clouds",tags:["tea","views","mix"],score:8,desc:"Slow down among tea estates, old railways and misty streets."},
+{id:"kalimpong",name:"Kalimpong",type:"Quiet hills",filter:"Quiet hills",scene:"ridge",icon:"✿",distance:"65 km",time:"2–3 hr",best:"Flower nurseries & views",tags:["quiet","views","mix"],score:8,desc:"Balconies, monasteries and nurseries set above the river valley."},
+{id:"lephajagat",name:"Lepchajagat",type:"Quiet hills",filter:"Quiet hills",scene:"forest",icon:"♧",distance:"75 km",time:"3 hr",best:"A forest hideaway",tags:["quiet","views","mix"],score:7,desc:"A tiny pine-forest village with a lovely view toward Kanchenjunga."},
+{id:"tinchuley",name:"Tinchuley",type:"Quiet hills",filter:"Quiet hills",scene:"forest",icon:"⌂",distance:"75 km",time:"3 hr",best:"Village life, mountain air",tags:["quiet","tea","views"],score:7,desc:"A peaceful village stay near orange orchards and tea gardens."},
+{id:"lamahatta",name:"Lamahatta",type:"Quiet hills",filter:"Quiet hills",scene:"forest",icon:"♧",distance:"75 km",time:"2.5–3 hr",best:"Garden trail & prayer flags",tags:["quiet","views","mix"],score:7,desc:"Walk the forest garden trail and take in the ridge-top scenery."},
+{id:"takdah",name:"Takdah",type:"Tea & towns",filter:"Tea & towns",scene:"tea",icon:"☕",distance:"70 km",time:"2.5–3 hr",best:"Tea estates & heritage",tags:["tea","quiet","mix"],score:7,desc:"A quiet cantonment town wrapped in old bungalows and tea slopes."},
+{id:"chatakpur",name:"Chatakpur",type:"Wild & green",filter:"Wild & green",scene:"forest",icon:"♧",distance:"80 km",time:"3–4 hr",best:"Forest village on the ridge",tags:["wild","views","quiet"],score:7,desc:"A small eco-village inside the forest, best for an overnight stay."},
+{id:"manebhanjan",name:"Manebhanjan",type:"Big views",filter:"Big views",scene:"trek",icon:"↟",distance:"90 km",time:"3–4 hr",best:"The trailhead to Sandakphu",tags:["views","wild"],score:6,desc:"A mountain gateway and old Land Rover country near the Nepal border."},
+{id:"sandakphu",name:"Sandakphu",type:"Big views",filter:"Big views",scene:"trek",icon:"△",distance:"110 km",time:"5+ hr",best:"High Himalayan panoramas",tags:["views","wild"],score:6,desc:"Longer, adventurous days lead to unforgettable Himalayan views."},
+{id:"ghoom",name:"Ghoom",type:"Tea & towns",filter:"Tea & towns",scene:"urban",icon:"🚂",distance:"75 km",time:"3 hr",best:"The high station stop",tags:["tea","views","mix"],score:6,desc:"A high-altitude railway stop, monastery and easy hop from Darjeeling."},
+{id:"sevoke",name:"Sevoke & Coronation Bridge",type:"Big views",filter:"Big views",scene:"ridge",icon:"⌁",distance:"25 km",time:"45–60 min",best:"A quick Teesta-side detour",tags:["views","wild","mix"],score:9,desc:"A scenic river crossing and forested foothill drive near Siliguri."},
+{id:"mahananda",name:"Mahananda Sanctuary",type:"Wild & green",filter:"Wild & green",scene:"wild",icon:"♢",distance:"15 km",time:"30–45 min",best:"Forest close to town",tags:["wild","quiet","mix"],score:9,desc:"A nearby forest reserve for a short nature break; check access locally."},
+{id:"lataguri",name:"Lataguri & Dooars",type:"Wild & green",filter:"Wild & green",scene:"wild",icon:"♢",distance:"75 km",time:"2–3 hr",best:"Gateway to the Dooars",tags:["wild","views"],score:6,desc:"Tea, forest and wildlife country at the edge of the Dooars."}
+];
+let activeFilter="All", activeStyle="mix";
+const selected=new Set();
+const grid=document.getElementById("destination-grid");
+function cardMarkup(p){return '<article class="destination-card"><div class="scene '+p.scene+'"><span class="sun-disc"></span><span class="scene-icon">'+p.icon+'</span><span class="scene-note">'+p.best+'</span></div><div class="card-body"><div class="card-meta"><span class="type">'+p.type+'</span><span>'+p.distance+' from Siliguri</span></div><h3>'+p.name+'</h3><p>'+p.desc+'</p><div class="card-bottom"><span class="travel-time">◷ &nbsp;'+p.time+' by road</span><button class="add-button '+(selected.has(p.id)?"added":"")+'" data-add="'+p.id+'">'+(selected.has(p.id)?"✓ Added":"+ Add")+'</button></div></div></article>'}
+function renderCards(){const q=document.getElementById("search").value.trim().toLowerCase();const filtered=places.filter(p=>(activeFilter==="All"||p.filter===activeFilter)&&(!q||(p.name+" "+p.type+" "+p.desc).toLowerCase().includes(q)));grid.innerHTML=filtered.length?filtered.map(cardMarkup).join(""):'<div class="empty-state">No places match that search yet. Try another name or clear the filter.</div>'}
+function showToast(message){const t=document.getElementById("toast");t.textContent=message;t.classList.add("show");clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>t.classList.remove("show"),2300)}
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelector(".filter.active").classList.remove("active");b.classList.add("active");activeFilter=b.dataset.filter;renderCards()}));
+document.getElementById("search").addEventListener("input",renderCards);
+grid.addEventListener("click",e=>{const b=e.target.closest("[data-add]");if(!b)return;const id=b.dataset.add;if(selected.has(id)){selected.delete(id);showToast("Removed from your must-see list.");}else{selected.add(id);showToast("Added to your must-see list.");}renderCards()});
+document.querySelectorAll(".style-option").forEach(b=>b.addEventListener("click",()=>{document.querySelector(".style-option.active").classList.remove("active");b.classList.add("active");activeStyle=b.dataset.style}));
+function buildPlan(){
+ const days=Number(document.getElementById("days").value);
+ const pace=document.getElementById("pace").value;
+ const cap=pace==="easy"?1:pace==="full"?3:2;
+ const must=places.filter(p=>selected.has(p.id));
+ const rest=places.filter(p=>!selected.has(p.id)).sort((a,b)=>{
+   const aStyle=a.tags.includes(activeStyle)?3:0,bStyle=b.tags.includes(activeStyle)?3:0;
+   const aMix=activeStyle==="mix"?a.score:0,bMix=activeStyle==="mix"?b.score:0;
+   return (bStyle+bMix)-(aStyle+aMix)||b.score-a.score;
+ });
+ const needed=Math.min(days*cap,Math.max(days, must.length));
+ const chosen=[...must,...rest].slice(0,needed);
+ const output=document.getElementById("plan-output");
+ const dayNames=["First day","Second day","Third day","Fourth day","Fifth day"];
+ let html='<div class="plan-head"><h3>Your '+days+'-day sketch</h3><button id="copy-plan">Copy itinerary</button></div>';
+ for(let d=0;d<days;d++){
+   const stops=chosen.slice(d*cap,(d+1)*cap);
+   if(!stops.length)break;
+   html+='<div class="plan-day"><div class="day-label">'+dayNames[d]+'</div><div><div class="day-items">'+stops.map((p,i)=>'<div class="stop"><strong>'+p.name+'</strong><span>'+p.distance+' from Siliguri · '+(i===0?'Start with ':'Then ') +p.best.toLowerCase()+'</span></div>').join("")+'</div><div class="route-note">Keep the drive flexible: road times vary with weather, traffic and road conditions. Ask locally before setting out.</div></div></div>';
+ }
+ output.innerHTML=html;
+ document.getElementById("copy-plan").addEventListener("click",async()=>{const textPlan="Hillbound itinerary · "+days+" days\n"+Array.from(output.querySelectorAll(".plan-day")).map((row,i)=>"\n"+dayNames[i]+": "+Array.from(row.querySelectorAll(".stop strong")).map(x=>x.textContent).join(" → ")).join("");try{await navigator.clipboard.writeText(textPlan);showToast("Itinerary copied.");}catch(e){showToast("Copy isn’t available in this browser.");}});
+}
+document.getElementById("build-plan").addEventListener("click",buildPlan);
+document.getElementById("quick-plan").addEventListener("click",()=>{document.getElementById("days").value=document.getElementById("quick-days").value;document.getElementById("planner").scrollIntoView({behavior:"smooth"});buildPlan()});
+renderCards();
+</script>
 </body>
 </html>
